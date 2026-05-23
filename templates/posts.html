@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Posts</title>
+</head>
+<body>
+  <h1>Posts</h1>
+  {{range .}}
+    <article>
+      <h2>{{.Title}}</h2>
+      <p>{{.Body}}</p>
+    </article>
+  {{else}}
+    <p>No posts yet.</p>
+  {{end}}
+</body>
+</html>
